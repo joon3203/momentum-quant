@@ -1,0 +1,12 @@
+{
+  "initial_cash_usd": 1000.0,
+  "last_marked_equity_usd": 1006.55,
+  "marked_return_pct": 0.65,
+  "closed_trades": 1,
+  "win_rate_pct": 100.0,
+  "avg_pnl_usd": 6.55,
+  "profit_factor": null,
+  "max_marked_drawdown_pct": -0.06,
+  "unresolved_positions_at_data_end": 0,
+  "warning": "Unresolved exposure is marked-to-market, not assumed sold; fills are modeled, not guaranteed."
+}

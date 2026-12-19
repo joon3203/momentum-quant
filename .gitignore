@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+bars.csv
+paper_state.json
+results/
+venv/
+*.sqlite3
+*.egg-info/
+.DS_Store

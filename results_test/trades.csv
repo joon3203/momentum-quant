@@ -1,0 +1,2 @@
+symbol,entry_time,exit_time,entry_price,exit_price,quantity,pnl,return_pct,reason,gap_minutes,entry_date_et
+TEST,2026-09-22 13:56:00+00:00,2026-09-22 14:09:00+00:00,10.546050000000001,10.840706637000002,23,6.547102650999989,2.697898664113993,TARGET,1.0,2026-09-22
